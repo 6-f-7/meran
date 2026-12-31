@@ -1,25 +1,25 @@
-# مِران — تدريبك اليومي للإنجليزية المهنية 🇸🇦
+# Meran — Your Daily Professional English Practice
 
-تطبيق ويب بصفحة واحدة لتطوير الإنجليزية **المهنية والعملية**: مقابلات وظيفية، إيميلات، LinkedIn، ومصطلحات علم البيانات — بواجهة عربية كاملة (RTL) وشرح دائم بالعربي.
+A single-page web app for improving **professional, practical English**: job interviews, emails, LinkedIn, and data science terminology, with a fully Arabic (RTL) interface and explanations in Arabic throughout.
 
-## المزايا
+## Features
 
-- ✍️ **تدريب كتابة بتصحيح ذكي** — اكتب أي نص إنجليزي والذكاء الاصطناعي (Claude) يصحح أخطاءك واحداً واحداً، يشرح كل خطأ بالعربي (قواعد، اختيار كلمات، أسلوب)، ويعطيك صياغة أكثر احترافية.
-- 🃏 **مفردات بتكرار متباعد (Spaced Repetition)** — ٧٨ بطاقة في ٤ أقسام، كل بطاقة فيها المعنى بالعربي والإنجليزي و٣ أمثلة واقعية، مع ٥ كلمات جديدة يومياً ومراجعة مجدولة (١، ٢، ٤، ٨، ١٥، ٣٠ يوماً).
-- 🎤 **تدريب مقابلات** — ١٢ سؤال مقابلة شائعاً لوظائف Data Science. اكتب إجابتك ويقيّمها الذكاء الاصطناعي لغوياً من ١٠، ويعطيك نسخة محسّنة مع شرح الفروقات بالعربي.
-- 🧩 **ثبّت الكلمة بثلاث جمل مختلفة** — اكتب ٣ جمل من عندك لكل كلمة، والذكاء الاصطناعي يتأكد أن الاستخدام صحيح وأن كل جملة بسياق مختلف عن سابقاتها.
-- ⭐ **أضف كلماتك** — أي كلمة تصادفها: يتحقق التطبيق أنها كلمة صحيحة (ويقترح تصحيحاً لو كانت خاطئة)، ثم يولّد معناها بالعربي والإنجليزي و٣ أمثلة — بالذكاء الاصطناعي أو بالقاموس المجاني بدون أي مفتاح.
-- 🗓️ **خطة يوم** — شاشة رئيسية بمهامك اليومية الخمس، مع عداد أيام متتالية (streak) ونشاط آخر ٧ أيام.
+- ✍️ **Writing practice with smart correction**: Write any English text and AI (Claude) corrects your mistakes one by one, explains each in Arabic (grammar, word choice, style), and suggests a more professional phrasing.
+- 🃏 **Vocabulary with spaced repetition**: 78 cards in 4 categories. Each card has the meaning in Arabic and English plus 3 realistic examples, with 5 new words a day and scheduled reviews (after 1, 2, 4, 8, 15, and 30 days).
+- 🎤 **Interview practice**: 12 common interview questions for data science roles. Write your answer and AI scores its language out of 10, then gives an improved version with the differences explained in Arabic.
+- 🧩 **Lock in each word with three sentences**: Write 3 sentences of your own for each word. AI checks that the usage is correct and that each sentence uses a different context.
+- ⭐ **Add your own words**: For any word you come across, the app checks that it's a real word (and suggests a correction if not), then generates its Arabic and English meanings and 3 examples, using AI or a free dictionary that needs no API key.
+- 🗓️ **Daily plan**: A home screen with your five daily tasks, a streak counter, and your activity over the last 7 days.
+  
+## Usage
 
-## طريقة الاستخدام
+The app is a single file (`index.html`) with no dependencies or build step. There are two ways to run it:
 
-التطبيق ملف واحد (`index.html`) بدون أي اعتماديات أو خطوة بناء. طريقتان لتشغيله:
+1. **Inside Claude (recommended)**: As an Artifact on claude.ai, AI features work with no setup, and you can share the link with anyone who has a Claude account.
+2. **Standalone (GitHub Pages or locally)**: Flashcards and progress tracking work out of the box. To enable correction and scoring, add an [Anthropic API](https://platform.claude.com/) key from the "My Progress" (تقدمي) tab. The key is stored only in your browser.
 
-1. **داخل Claude (الأفضل)** — كـ Artifact على claude.ai: ميزات الذكاء الاصطناعي تعمل تلقائياً بدون أي إعداد، وتقدر تشارك الرابط مع أي شخص عنده حساب Claude.
-2. **مستقلاً (GitHub Pages أو محلياً)** — البطاقات والتتبع تعمل مباشرة. لتفعيل التصحيح والتقييم، أضف مفتاح [Anthropic API](https://platform.claude.com/) من تبويب «تقدمي» (يُحفظ في متصفحك فقط).
+## Tech
 
-## تقنياً
-
-- HTML/CSS/JS خام في ملف واحد، تصميم متجاوب mobile-first، ويدعم الوضع الفاتح والداكن.
-- الذكاء الاصطناعي: `window.claude.complete` داخل Claude، أو Anthropic Messages API مباشرة (موديل `claude-opus-4-8`) عند استخدام مفتاح API.
-- الحفظ: `window.storage` إذا كان متاحاً، وإلا `localStorage`، وإلا في الذاكرة مع تنبيه للمستخدم.
+- Vanilla HTML/CSS/JS in one file, mobile-first responsive design, with light and dark modes.
+- AI: `window.claude.complete` inside Claude, or the Anthropic Messages API directly (model `claude-opus-4-8`) when using an API key.
+- Storage: `window.storage` when available, otherwise `localStorage`, otherwise in memory with a warning to the user.
